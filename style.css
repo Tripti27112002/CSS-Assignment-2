@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/31/fd/5d/seaside.jpg?w=1200&h=-1&s=1);
+    background-repeat: no-repeat;
+    border: 8px solid yellow;
+    background-size: cover;
+
+}
+.heading{
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+}
+.h1 , .h2 , .h3{
+    color: white;
+    border-radius: 50px;
+    width: 400px;
+    margin: -10px;
+    padding: 20px;
+    height: 200px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    align-items: self-end;
+    background-color: rgb(0, 0, 0);
+    border: 7px solid rgb(255, 0, 0);
+    border-radius: 50px;
+}
+.h2{
+    width: 530px;
+    height: 100px;
+    padding-top: 40px;
+    margin:30px 380px;
+    position: absolute;
+    
+
+}
+.h3{
+     width: 400px;
+    height: 200px;
+    padding-top: 40px;
+    margin:-10px 900px;
+    position: absolute;
+   }
+.h1{
+    padding-top: 40px;
+}
+#bottom{
+    display: flex;
+  }
+  
+  #offer{
+    height:450px;
+    width: 450px;
+    border: 7px solid grey;
+    border-radius: 50%;
+    background-color: rgb(70, 189, 189);
+    margin-top: 70px;
+    text-align: justify;
+  }
+  
+  .p1{
+    color: black;
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 30px;
+    font-style: italic;
+    margin-top: 150px;
+    margin-left: 90px;
+  }
+
+  .p2{
+    color: black;
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 40px;
+    margin-top: 30px;
+  }
+  
+  .p3{
+    color: black;
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-size: x-large;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 50px;
+    margin-top: 50px;
+visibility: hidden;
+  }
+  
+#bottom2{
+  display: flex;
+  justify-content: center;
+  border: 7px dashed red;
+  width: 500px;
+  height: 770px;
+  background-color: rgba(35, 36, 33, 0.877);
+}
+#offer1{
+  display: flex;
+  color: red;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+.form-details{
+  color: red;
+  display: flex;
+  font-weight: 600;
+  font-size: x-large;
+  justify-content: center;
+  margin-top: 10px;
+}
+.card1{
+  display: flex;
+  margin-left: 60px;
+  width: 300px;
+  align-items: center;
+  justify-content: center;
+  
+}
+.card{
+  display: flex;
+  margin-left: 180px;
+
+
+}
+.abc {
+    width: 530px;
+    height: 100px;
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    padding-top: 25px;
+    margin: 100px 440px 7px ;
+    background-color: rgb(0, 0, 0);
+    border: 5px solid rgb(255, 0, 0);
+    border-radius: 50px;
+    font-size: 35px;
+}
+.cart {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.boxA, .boxB, .boxC, .boxD, .boxE, .boxF {
+    width: 350px;
+    height: auto;
+    background-color: rgb(0, 247, 255);
+    border: 2px solid green;
+    border-radius: 30px;
+    margin: 30px;
+}
+
+.boxA h2, .boxB h2, .boxC h2, .boxD h2, .boxE h2, .boxF h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(2, 0, 134);
+    padding: 20px;
+    
+}
+.boxA ul, .boxB ul, .boxC ul, .boxD ul, .boxE ul, .boxF ul {
+    font-size: 18px;
+    color: rgb(11, 8, 158);
+    width: 100%;
+    margin: 10px 50px;
+   padding-left: 60px;
+}
